@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: hub
+      POSTGRES_DB: hub
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hub"]
+      interval: 3s
+      retries: 20
+  backend:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    environment:
+      DATABASE_URL: postgresql://hub:${POSTGRES_PASSWORD}@db:5432/hub
+      DATA_SOURCE_DIR: /data
+      STORAGE_DIR: /app/storage
+      SECRET_KEY: ${SECRET_KEY:-}
+      SETUP_TOKEN: ${SETUP_TOKEN:?set SETUP_TOKEN in .env}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      LLM_MODEL: ${LLM_MODEL:-claude-opus-5-6}
+    volumes:
+      - ${DATA_SOURCE_HOST_DIR:-./demo_data}:/data:ro
+      - storage:/app/storage
+    depends_on:
+      db: {condition: service_healthy}
+  web:
+    build: {context: ., dockerfile: frontend/Dockerfile}
+    ports: ["127.0.0.1:${WEB_PORT:-8080}:80"]
+    depends_on: [backend]
+volumes:
+  pgdata:
+  storage:

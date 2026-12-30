@@ -1,0 +1,212 @@
+[
+  {
+    "word": "شلونك",
+    "meaning": "كيف حالك",
+    "category": "Expression",
+    "example": "شلونك اليوم؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "باچر",
+    "meaning": "غداً",
+    "category": "Time",
+    "example": "أشوفك باچر.",
+    "source": "demo_data"
+  },
+  {
+    "word": "هواية",
+    "meaning": "كثير",
+    "category": "Quantity",
+    "example": "اشتاقيتلك هواية.",
+    "source": "demo_data"
+  },
+  {
+    "word": "شكو",
+    "meaning": "ماذا يوجد",
+    "category": "Expression",
+    "example": "شكو ماكو؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "زين",
+    "meaning": "جيد",
+    "category": "Adjective",
+    "example": "هذا شغل زين.",
+    "source": "demo_data"
+  },
+  {
+    "word": "هسه",
+    "meaning": "الآن",
+    "category": "Time",
+    "example": "هسه أجي.",
+    "source": "demo_data"
+  },
+  {
+    "word": "ماكو",
+    "meaning": "لا يوجد",
+    "category": "Expression",
+    "example": "ماكو مشكلة.",
+    "source": "demo_data"
+  },
+  {
+    "word": "اكو",
+    "meaning": "يوجد",
+    "category": "Expression",
+    "example": "اكو أحد بالبيت؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "شوية",
+    "meaning": "قليل",
+    "category": "Quantity",
+    "example": "انتظر شوية.",
+    "source": "demo_data"
+  },
+  {
+    "word": "خوش",
+    "meaning": "جيد، حسن",
+    "category": "Adjective",
+    "example": "خوش فكرة.",
+    "source": "demo_data"
+  },
+  {
+    "word": "چبير",
+    "meaning": "كبير",
+    "category": "Adjective",
+    "example": "بيتهم چبير.",
+    "source": "demo_data"
+  },
+  {
+    "word": "زغير",
+    "meaning": "صغير",
+    "category": "Adjective",
+    "example": "عنده أخ زغير.",
+    "source": "demo_data"
+  },
+  {
+    "word": "البارحة",
+    "meaning": "أمس",
+    "category": "Time",
+    "example": "شفته البارحة.",
+    "source": "demo_data"
+  },
+  {
+    "word": "هنا",
+    "meaning": "في هذا المكان",
+    "category": "Place",
+    "example": "تعال هنا.",
+    "source": "demo_data"
+  },
+  {
+    "word": "هناك",
+    "meaning": "في ذلك المكان",
+    "category": "Place",
+    "example": "الكتاب هناك.",
+    "source": "demo_data"
+  },
+  {
+    "word": "وين",
+    "meaning": "أين",
+    "category": "Question",
+    "example": "وين رايح؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "شوكت",
+    "meaning": "متى",
+    "category": "Question",
+    "example": "شوكت ترجع؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "ليش",
+    "meaning": "لماذا",
+    "category": "Question",
+    "example": "ليش تأخرت؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "شلون",
+    "meaning": "كيف",
+    "category": "Question",
+    "example": "شلون أوصل للسوق؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "منو",
+    "meaning": "من",
+    "category": "Question",
+    "example": "منو بالباب؟",
+    "source": "demo_data"
+  },
+  {
+    "word": "أريد",
+    "meaning": "أرغب",
+    "category": "Verb",
+    "example": "أريد چاي.",
+    "source": "demo_data"
+  },
+  {
+    "word": "يحچي",
+    "meaning": "يتكلم",
+    "category": "Verb",
+    "example": "يحچي بهدوء.",
+    "source": "demo_data"
+  },
+  {
+    "word": "يباوع",
+    "meaning": "ينظر",
+    "category": "Verb",
+    "example": "يباوع من الشباك.",
+    "source": "demo_data"
+  },
+  {
+    "word": "يگعد",
+    "meaning": "يجلس",
+    "category": "Verb",
+    "example": "يگعد ويه أهله.",
+    "source": "demo_data"
+  },
+  {
+    "word": "يروح",
+    "meaning": "يذهب",
+    "category": "Verb",
+    "example": "يروح للدوام.",
+    "source": "demo_data"
+  },
+  {
+    "word": "چاي",
+    "meaning": "شاي",
+    "category": "Food",
+    "example": "استكان چاي.",
+    "source": "demo_data"
+  },
+  {
+    "word": "خبز",
+    "meaning": "خبز",
+    "category": "Food",
+    "example": "خبز حار من التنور.",
+    "source": "demo_data"
+  },
+  {
+    "word": "تمن",
+    "meaning": "أرز",
+    "category": "Food",
+    "example": "تمن ومرگ.",
+    "source": "demo_data"
+  },
+  {
+    "word": "مرگ",
+    "meaning": "يخنة",
+    "category": "Food",
+    "example": "مرگ باميا.",
+    "source": "demo_data"
+  },
+  {
+    "word": "استكان",
+    "meaning": "قدح الشاي الصغير",
+    "category": "Object",
+    "example": "انطيني استكان.",
+    "source": "demo_data"
+  }
+]
